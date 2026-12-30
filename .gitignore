@@ -1,0 +1,6 @@
+/.env
+.venv/
+.idea/
+__pycache__/
+/llm-application-with-rag.zip
+/tax_docs.zip
